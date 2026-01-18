@@ -111,17 +111,17 @@ Thaliana Space to firma działająca w innowacyjnej branży łączącej technolo
 git clone https://github.com/thaliana-space/mentoring.git
 cd mentoring
 
-# Install dependencies
+# Install dependencies (root & workspaces)
 npm install
 
-# Setup environment variables
+# Backend Setup
+cd src/backend
 cp .env.example .env
-# Edit .env with your configuration
-
-# Database setup
+# Edit .env with your database credentials
 npx prisma migrate dev
+cd ../..
 
-# Start development servers
+# Start development servers (from root)
 npm run dev:backend  # Backend on http://localhost:3000
 npm run dev:frontend # Frontend on http://localhost:5173
 ```
