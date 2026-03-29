@@ -1,0 +1,16 @@
+{
+  "name": "mentoring-platform",
+  "version": "1.0.0",
+  "description": "Thaliana Space Mentoring Platform",
+  "workspaces": [
+    "src/backend",
+    "src/frontend",
+    "src/shared"
+  ],
+  "scripts": {
+    "dev:backend": "npm run start:dev -w backend",
+    "dev:frontend": "npm run dev -w frontend",
+    "install:all": "npm install"
+  },
+  "license": "Proprietary"
+}
